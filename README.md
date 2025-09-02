@@ -413,8 +413,8 @@ If you use this code in your research, please cite:
 ## Contact
 
 For questions, suggestions, or collaboration opportunities, please reach out:
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn Profile]
+- Email: dambhareparth64@gmail.com
+- LinkedIn: www.linkedin.com/in/parth-dambhare
 - GitHub Issues: [Project Issues Page]
 
 ---
